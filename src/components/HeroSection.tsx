@@ -20,9 +20,10 @@ export const HeroSection = ({ className }: { className?: string }) => {
 
         <div className="flex flex-col">
           <h1 className="text-4xl sm:text-5xl font-medium tracking-normal font-instrumentSerif italic">Kushal Nandwani</h1>
-          <p className="max-sm:text-xs tracking-wider uppercase mt-0.5">
+          <p className="max-sm:text-sm tracking-wider uppercase mt-0.5">
             React Native & Full-Stack Engineer
-            <span className="text-muted-foreground mx-2">|</span>
+            <br className="sm:hidden" />
+            <span className="text-muted-foreground mx-2 max-sm:hidden">|</span>
             {formatExpTime(totalWorkExp)} Exp.
             <span className="text-muted-foreground mx-2">|</span>
             Open to work
