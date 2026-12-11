@@ -19,8 +19,8 @@ export const HeroSection = ({ className }: { className?: string }) => {
         <Image src={AVATAR_IMG_URL} alt="my avatar" className="w-32 h-32 rounded-full object-cover object-top" width={1000} height={1000} />
 
         <div className="flex flex-col">
-          <h1 className="text-3xl sm:text-5xl font-medium tracking-normal font-instrumentSerif italic">Kushal Nandwani</h1>
-          <p className="tracking-wider uppercase mt-0.5">
+          <h1 className="text-4xl sm:text-5xl font-medium tracking-normal font-instrumentSerif italic">Kushal Nandwani</h1>
+          <p className="max-sm:text-xs tracking-wider uppercase mt-0.5">
             React Native & Full-Stack Engineer
             <span className="text-muted-foreground mx-2">|</span>
             {formatExpTime(totalWorkExp)} Exp.
